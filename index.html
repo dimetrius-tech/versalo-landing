@@ -54,6 +54,14 @@ input[aria-invalid="true"]{border-color:#dc2626}
 .error{color:#dc2626;font-size:.9rem;margin-top:6px;min-height:1em}
 .success{background:#dcfce7;color:#166534;border-radius:10px;padding:16px;font-weight:600;text-align:center}
 form .btn{width:100%}
+.faq{max-width:720px;margin:0 auto}
+details{border:1px solid #e0e7ff;border-radius:14px;margin-bottom:12px;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:18px 20px;list-style:none;position:relative;padding-right:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:#4f46e5}
+details[open] summary::after{content:"\2212"}
+summary:focus-visible{outline:3px solid #a5b4fc;outline-offset:2px;border-radius:14px}
+details p{margin:0;padding:0 20px 18px;color:#475569}
 footer{padding:28px 0;color:#64748b;font-size:.9rem;text-align:center;border-top:1px solid #e2e8f0}
 </style>
 </head>
@@ -105,6 +113,26 @@ footer{padding:28px 0;color:#64748b;font-size:.9rem;text-align:center;border-top
           <li>Cancel anytime</li>
         </ul>
         <a class="btn" href="#signup">Start with Starter</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq">
+    <div class="wrap">
+      <h2 id="faq">Questions Shopify owners ask</h2>
+      <div class="faq">
+        <details>
+          <summary>Do I need to change my theme or write any code?</summary>
+          <p>No. Connect your store and Versalo publishes translated product pages, collections and checkout without touching your theme code.</p>
+        </details>
+        <details>
+          <summary>Will my translated pages show up on Google?</summary>
+          <p>Yes. Every language gets its own URL with translated titles and descriptions, so shoppers can find you in search in their own language.</p>
+        </details>
+        <details>
+          <summary>Can I fix a translation, and can I cancel if it isn't for me?</summary>
+          <p>You can edit any translation in the visual editor and keep brand names untranslated. The Starter plan is $19/month and you can cancel anytime.</p>
+        </details>
       </div>
     </div>
   </section>
